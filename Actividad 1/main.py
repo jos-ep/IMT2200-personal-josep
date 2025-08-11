@@ -39,7 +39,7 @@ ax.set_xlim(xlim)
 ax.set_ylim(ylim);
 
 ## Reemplace 'XXX' por su apellido
-ax.set_title('RM - Población total por manzana - Censo 2017 - Ejecutado por XXXX',fontsize=10)
+ax.set_title('RM - Población total por manzana - Censo 2017 - Ejecutado por Iñíguez',fontsize=10)
 
 ## Reemplace 'XXX' por su apellido en el nombre del archivo de salida 
-fig.savefig('PoblacionRM_C2017_XXXX.jpg')
+fig.savefig('PoblacionRM_C2017_Iñíguez.jpg')
