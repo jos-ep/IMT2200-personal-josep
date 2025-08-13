@@ -13,3 +13,5 @@ Ahora enumeraré los lo que hace diferente este jupyter notebook respecto al ant
 - La generación del mapa la hice en un ciclo for, de tal forma que se hagan 2 mapas:
   - Uno con menos zoom que muestre los centros urbanos aledaños y conectados a Santiago.
   - Otro con mas zoom que muestre casi en exclusiva la ciudad de Santiago.
+
+
