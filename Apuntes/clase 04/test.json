@@ -1,0 +1,40 @@
+json_list = [
+    { 
+        'class': 'Year 1', 
+        'student count': 35, 
+        'room': 'A2',
+        'info': {
+            'teachers': { 
+                'math': 'Emmy Noether', 
+                'physics': 'Richard Feynman' 
+            }
+        },
+        'students': [
+            { 
+                'name': 'Mary', 
+                'sex': 'F', 
+                'grades': { 'math': 75, 'physics': 98 } 
+            },
+            { 
+                'name': 'James', 
+                'sex': 'M', 
+                'grades': { 'math': 80, 'physics': 78 } 
+            },
+        ]
+    },
+    { 
+        'class': 'Year 2', 
+        'student count': 28, 
+        'room': 'A4',
+        'info': {
+            'teachers': { 
+                'math': 'Alan Turing', 
+                'physics': 'Vera Rubin' 
+            }
+        },
+        'students': [
+            { 'name': 'Tony', 'sex': 'M' },
+            { 'name': 'Jacqueline', 'sex': 'F' },
+        ]
+    },
+]
